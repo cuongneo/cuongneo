@@ -1,7 +1,7 @@
 <div align="center">
   <h1>👋 Xin chào, mình là NeoC</h1>
-  <p><strong>Xây dựng phần mềm & công cụ thực chiến cho Windows & Cloud</strong><br />
-  <em>Building practical Windows apps & Cloud automation tools</em></p>
+  <p><strong>Xây dựng phần mềm & công cụ thực chiến</strong><br />
+  <em>Building practical automation tools</em></p>
 
   <p>
     <a href="https://cuongthethoi.com">
