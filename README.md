@@ -21,7 +21,7 @@
 
 ### 🚀 Dự án nổi bật • Featured Projects
 
-#### 🧹 [SweepNeo](https://github.com/cuongneo/SweepNeo) — Dọn dẹp máy tính an toàn cho Windows (macOS sắp ra mắt)
+#### 🧹 [SweepNeo](https://github.com/cuongneo/SweepNeo) — Dọn dẹp máy tính an toàn cho Windows & macOS (Apple Silicon + Intel)
 - **🇻🇳 Tiếng Việt:** Ứng dụng dọn rác và bộ nhớ đệm an toàn cho Windows — **mặc định chuyển vào Thùng rác (Recycle Bin)** để khôi phục 100%, không quảng cáo, không chạy ngầm, không đụng Registry hay mật khẩu trình duyệt, tích hợp **Chế độ Chổi Nổi trong suốt 100%** trên Desktop, Soi file lớn và Quản lý khởi động cùng Windows.
 - **🇬🇧 English:** A clean, privacy-first Windows PC cleaner that moves junk to the Recycle Bin by default — zero ads, zero background bloat, zero registry scareware — featuring a unique **100% transparent Floating Broom** desktop widget, Large Files Finder, and Windows Startup Manager.
 
@@ -29,7 +29,7 @@
   <p>
     <a href="https://sweepneo.cuongthethoi.com"><strong>🌐 Trang chủ / Website (sweepneo.cuongthethoi.com)</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/SweepNeo/releases/latest"><strong>⬇️ Tải xuống / Download SweepNeo (.exe)</strong></a>
+    <a href="https://github.com/cuongneo/SweepNeo/releases/latest"><strong>⬇️ Tải xuống / Download SweepNeo (Windows & macOS)</strong></a>
   </p>
 </div>
 
