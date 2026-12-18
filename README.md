@@ -24,7 +24,7 @@
 
 <div align="center">
   <a href="https://keepdriveneo.cuongthethoi.com/">
-    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=2" alt="KeepDriveNeo Interface" width="92%" />
+    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=3" alt="KeepDriveNeo Interface" width="92%" />
   </a>
   <p>
     <a href="https://keepdriveneo.cuongthethoi.com/"><strong>🌐 Trang chủ / Homepage</strong></a>
