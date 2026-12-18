@@ -22,12 +22,12 @@
 - **🇻🇳 Tiếng Việt:** Phần mềm Windows thay thế Air Explorer, tự lưu tiến độ **từng file** (SQLite WAL) chống mất tác vụ khi mất điện, tải nối tiếp từng khối (Byte-level Resume), hỗ trợ chuyển **Drive ↔ Drive trực tiếp trên máy chủ Google (0 tốn mạng)** và tự xử lý hạn mức 750GB/ngày.
 - **🇬🇧 English:** A resilient Windows multi-cloud & Google Drive transfer manager with per-file SQLite WAL crash recovery, byte-level resumable uploads, zero-bandwidth Google Server-Side Copy, and smart 750GB/day quota handling.
 
-<div align="center">
-  <a href="https://github.com/cuongneo/KeepDriveNeo">
+<div align="center"
+>  <a href="https://github.com/cuongneo/KeepDriveNeo">
     <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png" alt="KeepDriveNeo Interface" width="92%" />
   </a>
   <p>
-    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download KeepDriveNeo v3.1.0 (.exe)</strong></a>
+    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download KeepDriveNeo(.exe)</strong></a>
     &nbsp;•&nbsp;
     <a href="https://github.com/cuongneo/KeepDriveNeo"><strong>📖 Xem chi tiết / View Project</strong></a>
   </p>
