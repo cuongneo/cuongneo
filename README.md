@@ -10,13 +10,28 @@
     <a href="https://github.com/cuongneo/KeepDriveNeo">
       <img src="https://img.shields.io/badge/Dự%20án%20nổi%20bật-KeepDriveNeo-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="KeepDriveNeo" />
     </a>
+    <a href="https://sweepneo.cuongthethoi.com">
+      <img src="https://img.shields.io/badge/Mới%20ra%20mắt-SweepNeo-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="SweepNeo" />
+    </a>
     <img src="https://img.shields.io/badge/Location-Vietnam-dc2626?style=for-the-badge" alt="Vietnam" />
   </p>
 </div>
 
 ---
 
-### 🚀 Dự án nổi bật • Featured Project
+### 🚀 Dự án nổi bật • Featured Projects
+
+#### 🧹 [SweepNeo](https://github.com/cuongneo/SweepNeo) — Dọn dẹp máy tính an toàn cho Windows (macOS sắp ra mắt)
+- **🇻🇳 Tiếng Việt:** Ứng dụng dọn rác và bộ nhớ đệm an toàn cho Windows — **mặc định chuyển vào Thùng rác (Recycle Bin)** để khôi phục 100%, không quảng cáo, không chạy ngầm, không đụng Registry hay mật khẩu trình duyệt, tích hợp **Chế độ Chổi Nổi trong suốt 100%** trên Desktop, Soi file lớn và Quản lý khởi động cùng Windows.
+- **🇬🇧 English:** A clean, privacy-first Windows PC cleaner that moves junk to the Recycle Bin by default — zero ads, zero background bloat, zero registry scareware — featuring a unique **100% transparent Floating Broom** desktop widget, Large Files Finder, and Windows Startup Manager.
+
+<div align="center">
+  <p>
+    <a href="https://sweepneo.cuongthethoi.com"><strong>🌐 Trang chủ / Website (sweepneo.cuongthethoi.com)</strong></a>
+    &nbsp;•&nbsp;
+    <a href="https://github.com/cuongneo/SweepNeo/releases/latest"><strong>⬇️ Tải xuống / Download SweepNeo (.exe)</strong></a>
+  </p>
+</div>
 
 #### ☁️ [KeepDriveNeo](https://github.com/cuongneo/KeepDriveNeo) — Quản lý & Chuyển dữ liệu Google Drive / Đa Cloud cho Windows
 - **🇻🇳 Tiếng Việt:** Phần mềm Windows thay thế Air Explorer, tự lưu tiến độ **từng file** (SQLite WAL) chống mất tác vụ khi mất điện, tải nối tiếp từng khối (Byte-level Resume), hỗ trợ chuyển **Drive ↔ Drive trực tiếp trên máy chủ Google (0 tốn mạng)** và tự xử lý hạn mức 750GB/ngày.
