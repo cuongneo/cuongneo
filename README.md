@@ -24,12 +24,12 @@
 
 <div align="center">
   <a href="https://keepdriveneo.cuongthethoi.com/">
-    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=3" alt="KeepDriveNeo Interface" width="92%" />
+    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=4" alt="KeepDriveNeo Interface" width="92%" />
   </a>
   <p>
     <a href="https://keepdriveneo.cuongthethoi.com/"><strong>🌐 Trang chủ / Homepage</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download v3.2.3 (Windows &amp; macOS)</strong></a>
+    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download v3.3.0 (Windows &amp; macOS)</strong></a>
     &nbsp;•&nbsp;
     <a href="https://github.com/cuongneo/KeepDriveNeo"><strong>📖 Xem chi tiết / View Project</strong></a>
   </p>
