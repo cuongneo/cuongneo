@@ -29,7 +29,7 @@
   <p>
     <a href="https://keepdriveneo.cuongthethoi.com/"><strong>🌐 Trang chủ / Homepage</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download v3.3.4 (Windows &amp; macOS)</strong></a>
+    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download v3.3.5 (Windows &amp; macOS)</strong></a>
     &nbsp;•&nbsp;
     <a href="https://github.com/cuongneo/KeepDriveNeo"><strong>📖 Xem chi tiết / View Project</strong></a>
   </p>
