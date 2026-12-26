@@ -1,51 +1,66 @@
 <div align="center">
   <h1>👋 Xin chào, mình là NeoC</h1>
-  <p><strong>Xây dựng phần mềm & công cụ thực chiến cho Windows & Cloud</strong><br />
-  <em>Building practical Windows apps & Cloud automation tools</em></p>
+  <p><strong>Chuyên gia thiết kế bao bì dược &amp; Indie Builder xây dựng hệ sinh thái phần mềm miễn phí, 0 quảng cáo</strong><br />
+  <em>Pharmaceutical Packaging Designer &amp; Indie Builder — Free, Ad-Free Software Ecosystem for Windows, macOS, Android &amp; iOS PWA</em></p>
 
   <p>
-    <a href="https://cuongthethoi.com">
-      <img src="https://img.shields.io/badge/Website-cuongthethoi.com-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website cuongthethoi.com" />
+    <a href="https://bio.cuongthethoi.com">
+      <img src="https://img.shields.io/badge/Hub-bio.cuongthethoi.com-f5c96b?style=for-the-badge" alt="NeoC Official Hub" />
     </a>
-    <a href="https://github.com/cuongneo/KeepDriveNeo">
-      <img src="https://img.shields.io/badge/Dự%20án%20nổi%20bật-KeepDriveNeo-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="KeepDriveNeo" />
+    <a href="https://www.cuongthethoi.com">
+      <img src="https://img.shields.io/badge/Blog-cuongthethoi.com-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white" alt="cuongthethoi.com" />
+    </a>
+    <a href="https://design.cuongthethoi.com/?lang=en">
+      <img src="https://img.shields.io/badge/Studio-NeoCVisual-0ea5e9?style=for-the-badge" alt="NeoCVisual Design Studio" />
     </a>
     <img src="https://img.shields.io/badge/Location-Vietnam-dc2626?style=for-the-badge" alt="Vietnam" />
   </p>
+
+  <p><sub>
+    🛡️ Bộ cài Windows chuẩn <b>Inno Setup 6</b> (<code>--onedir --noupx</code> + VersionInfo, sạch cảnh báo Defender) •
+    🍎 macOS Native (Apple Silicon M1–M4 &amp; Intel) •
+    🔐 Công khai mã kiểm tra <b>SHA-256</b> &amp; <code>SECURITY.md</code> •
+    💯 Miễn phí 100%, 0 quảng cáo, 0 telemetry
+  </sub></p>
 </div>
 
 ---
 
-### 🚀 Dự án nổi bật • Featured Project
+## 🚀 Hệ sinh thái 4 Phần mềm Miễn phí &amp; 0 Quảng cáo • NeoC Software Ecosystem
 
-#### ☁️ [KeepDriveNeo](https://github.com/cuongneo/KeepDriveNeo) — Quản lý & Chuyển dữ liệu Google Drive / Đa Cloud (Windows & macOS)
-- **🇻🇳 Tiếng Việt:** Phần mềm thay thế Air Explorer xây dựng trên **lõi mã nguồn mở Rclone uy tín** — chạy 100% cục bộ không qua máy chủ trung gian nên **tuyệt đối không lo lộ lọt thông tin**, tự lưu tiến độ từng file (SQLite WAL) chống mất điện, chuyển Drive ↔ Drive 0 tốn mạng và song ngữ Việt / Anh 1 chạm.
-- **🇬🇧 English:** A resilient Windows & macOS multi-cloud & Google Drive transfer manager built on the **trusted open-source Rclone core** (100% local, zero middleman servers), featuring per-file SQLite WAL crash recovery, byte-level resume, zero-bandwidth Google Server-Side Copy, and smart 750GB/day quota handling.
+| Phần mềm | Phiên bản | Nền tảng | Điểm nhấn kỹ thuật &amp; Bảo mật | Liên kết |
+| :--- | :---: | :--- | :--- | :--- |
+| **☁️ KeepDriveNeo** | **`v3.3.8`** | Windows 10/11 · macOS (M1–M4 / Intel) | Quản lý &amp; chuyển Google Drive / Đa Cloud (OneDrive, Dropbox, SFTP+SSH Key, NAS SMB) trên lõi **rclone v1.76.1** (100% cục bộ). Hàng đợi **SQLite WAL** chống mất điện, Server-Side Copy 0 tốn mạng, gắn ổ đĩa ảo VFS Full, chạy khay 24/7. Bộ cài **Inno Setup 6** sạch AV (`42.04 MB`). | [Trang chủ](https://keepdriveneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/KeepDriveNeo/releases/tag/v3.3.8) · [SECURITY](https://github.com/cuongneo/KeepDriveNeo/blob/main/SECURITY.md) |
+| **🧹 SweepNeo** | **`v1.2.3`** | Windows 10/11 · macOS (M1–M4 / Intel) | Dọn rác ổ đĩa &amp; tối ưu máy tính an toàn: **0% Registry**, **100% vào Thùng rác**, **0% chạy ngầm**. 6 công cụ (Allowlist Cache + AI/Dev, Cây thư mục, Gỡ app tận gốc, Khởi động, Sức khỏe máy) + Chổi Nổi trong suốt. Bộ cài **Inno Setup 6** sạch Defender (`33.51 MB`), ACL `icacls`/`0700`. | [Trang chủ](https://sweepneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/SweepNeo/releases/tag/v1.2.3) · [SECURITY](https://github.com/cuongneo/SweepNeo/blob/main/SECURITY.md) |
+| **✅ TickNeo** | **`v2.3.3`** | Windows 10/11 · macOS (M1–M4 / Intel) · iPhone PWA | Nhắc việc 2-trong-1: **TickAI** (quét file `.md` từ Antigravity, Claude, ChatGPT, Cursor) &amp; **TickDaily** đồng bộ Cloud 2 chiều mã hóa **E2E AES-256-GCM**. Bong bóng nổi (`--parent-pid` watchdog), `Ctrl+Alt+T`, `Ctrl+K`. Bộ cài **Inno Setup 6** sạch Defender (`33.30 MB`). | [Trang chủ](https://tickneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/TickNeo/releases/tag/v2.3.3) · [SECURITY](https://github.com/cuongneo/TickNeo/blob/main/SECURITY.md) |
+| **🖼️ FrameNeo** | **`v2.1.0`** | Android 5.0+ (APK `2.53 MB`) · iPhone/iPad PWA | Biến điện thoại cũ thành Khung ảnh số **Google Photos** bền bỉ 24/7: ghép 2–3 ảnh dọc, Lịch iCloud/Google `.ics`, Âm lịch VN offline, thời tiết, Quote &amp; Remote 4G PIN SHA-256. Vá 5 lỗi 24/7 (tự hồi phục Wi-Fi, chống OOM, bảo vệ nhiệt pin &amp; burn-in OLED, lịch ngủ `00:00`). | [Trang chủ](https://frameneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/FrameNeo/releases/tag/v2.1.0) · [SECURITY](https://github.com/cuongneo/FrameNeo/blob/main/SECURITY.md) |
 
 <div align="center">
   <a href="https://keepdriveneo.cuongthethoi.com/">
-    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=4" alt="KeepDriveNeo Interface" width="92%" />
+    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=11" alt="KeepDriveNeo v3.3.8 Dual-Pane Interface" width="90%" />
   </a>
-  <p>
-    <a href="https://keepdriveneo.cuongthethoi.com/"><strong>🌐 Trang chủ / Homepage</strong></a>
-    &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/KeepDriveNeo/releases/latest"><strong>⬇️ Tải xuống / Download v3.3.8 (Windows &amp; macOS)</strong></a>
-    &nbsp;•&nbsp;
-    <a href="https://github.com/cuongneo/KeepDriveNeo"><strong>📖 Xem chi tiết / View Project</strong></a>
-  </p>
+  <p><sub><b>KeepDriveNeo v3.3.8</b> — Miễn phí 100% trọn đời cho cộng đồng • <em>100% free forever for the community</em></sub></p>
 </div>
 
 ---
 
-### 🛠️ Tập trung phát triển • Focus Areas
+### 🔐 Chuẩn mực Đóng gói &amp; An toàn (Packaging &amp; Security Standards)
 
-- 💻 **Ứng dụng Windows (Windows Desktop Apps):** Giao diện hiện đại, cài đặt 1 chạm, tối ưu cho người dùng thực tế.
-- ☁️ **Quản lý & Đồng bộ Cloud (Cloud Storage & Sync):** Google Drive, Shared Drive, OneDrive, Dropbox, MEGA, mã hóa dữ liệu.
-- ⚡ **Tự động hóa công việc (Workflow Automation):** Công cụ tiết kiệm thời gian, hoạt động bền bỉ và chống mất dữ liệu.
+- **🇻🇳 Tiếng Việt:** Cả 3 ứng dụng desktop (`KeepDriveNeo`, `SweepNeo`, `TickNeo`) đều chuyển sang bộ cài **Inno Setup 6** (`--onedir --noupx`, đầy đủ `VersionInfo`, không dùng `.bat`/`taskkill` rác) giúp **sạch cảnh báo diệt virus**, nâng cấp tự đóng tiến trình cũ và giữ nguyên 100% dữ liệu người dùng. Mọi kho công khai tuân thủ kiến trúc giữ kín mã nguồn nhạy cảm, công khai đầy đủ mã **SHA-256** và chính sách **SECURITY.md**.
+- **🇬🇧 English:** All 3 desktop apps ship clean **Inno Setup 6** Windows installers (`--onedir --noupx` + full `VersionInfo`, zero legacy `.bat`/`taskkill` wrappers) alongside native **macOS Apple Silicon &amp; Intel `.dmg`** builds (`codesign --verify --deep --strict`). Every release publishes verified **SHA-256 checksums** and a dedicated **SECURITY.md** policy.
 
 ---
 
-### 📬 Liên hệ • Connect
+### 🎨 Thiết kế Thương mại &amp; Du lịch • Design Studio &amp; Vietnam Road
 
-- 🌐 **Website:** [cuongthethoi.com](https://cuongthethoi.com)
-- 💬 **Góp ý & Báo lỗi / Feedback & Issues:** [github.com/cuongneo/KeepDriveNeo/issues](https://github.com/cuongneo/KeepDriveNeo/issues)
+- **🎨 [NeoCVisual Design Studio](https://design.cuongthethoi.com/?lang=en):** Studio thiết kế bao bì &amp; ấn phẩm quảng cáo B2B chuyên sâu cho ngành **dược phẩm, thực phẩm bảo vệ sức khỏe (layout chuẩn GMP/FDA/Bộ Y tế VN), mỹ phẩm và thương mại điện tử** (10+ năm kinh nghiệm).
+- **🛵 Vietnam Road 4K POV:** Kênh video 4K góc nhìn thứ nhất đường phố Việt Nam ([YouTube @VietNamRoad68](https://www.youtube.com/@VietNamRoad68) · [Bilibili Vietnam Road 68](https://www.bilibili.tv/vi/space/1069095402)) kèm sản phẩm số **[Hanoi Offline Insider Map v1.1](https://payhip.com/b/O6QuL)** (bản đồ HTML song ngữ EN/中文 hoạt động 100% offline, 30 điểm bản địa xác minh 2026 + KML 2.2 + thẻ gọi món Point &amp; Order; [mirror Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi/e/616468)).
+- **🌐 [Hub Đa Ngôn Ngữ — bio.cuongthethoi.com](https://bio.cuongthethoi.com):** Danh mục chính thức 8 ngôn ngữ (VI/EN/JA/KO/ZH/FR/DE/ES) kết nối toàn bộ phần mềm, studio, blog và kênh nội dung.
+
+---
+
+### 📬 Kết nối &amp; Ủng hộ • Connect &amp; Support
+
+- 🌐 **Blog:** [cuongthethoi.com](https://www.cuongthethoi.com) · 🔗 **Hub:** [bio.cuongthethoi.com](https://bio.cuongthethoi.com) · 🎨 **Studio:** [design.cuongthethoi.com](https://design.cuongthethoi.com)
+- 📺 **YouTube:** [Cường ThếThôi](https://www.youtube.com/@cuongthethoi) · **TikTok:** [@cuongthethoi2568](https://www.tiktok.com/@cuongthethoi2568) · **Reddit:** [u/NeoC2568](https://www.reddit.com/user/NeoC2568/)
+- ☕ **Ủng hộ / Support:** [QR Ngân hàng](https://bio.cuongthethoi.com/#sec-contact) · [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi) · [PayPal](https://paypal.me/cuongneo)
