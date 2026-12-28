@@ -30,7 +30,7 @@
 
 | Phần mềm | Phiên bản | Nền tảng | Điểm nhấn kỹ thuật &amp; Bảo mật | Liên kết |
 | :--- | :---: | :--- | :--- | :--- |
-| **☁️ KeepDriveNeo** | **`v3.3.9`** | Windows 10/11 · macOS (M1–M4 / Intel) | Quản lý &amp; chuyển Google Drive / Đa Cloud (OneDrive, Dropbox, SFTP+SSH Key, NAS SMB) trên lõi **rclone v1.76.1** (100% cục bộ). Hàng đợi **SQLite WAL** chống mất điện, Server-Side Copy 0 tốn mạng, gắn ổ đĩa ảo VFS Full, chạy khay 24/7. Bộ cài **Inno Setup 6** sạch AV (`42.05 MB`). | [Trang chủ](https://keepdriveneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/KeepDriveNeo/releases/tag/v3.3.9) · [SECURITY](https://github.com/cuongneo/KeepDriveNeo/blob/main/SECURITY.md) |
+| **☁️ KeepDriveNeo** | **`v3.3.10`** | Windows 10/11 · macOS (M1–M4 / Intel) | Quản lý &amp; chuyển Google Drive / Đa Cloud (OneDrive, Dropbox, SFTP+SSH Key, NAS SMB) trên lõi **rclone v1.76.1** (100% cục bộ). Hàng đợi **SQLite WAL** chống mất điện, Server-Side Copy 0 tốn mạng, gắn ổ đĩa ảo VFS Full, chạy khay 24/7. Bộ cài **Inno Setup 6** sạch AV (`42.05 MB`). | [Trang chủ](https://keepdriveneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/KeepDriveNeo/releases/tag/v3.3.10) · [SECURITY](https://github.com/cuongneo/KeepDriveNeo/blob/main/SECURITY.md) |
 | **🧹 SweepNeo** | **`v1.2.3`** | Windows 10/11 · macOS (M1–M4 / Intel) | Dọn rác ổ đĩa &amp; tối ưu máy tính an toàn: **0% Registry**, **100% vào Thùng rác**, **0% chạy ngầm**. 6 công cụ (Allowlist Cache + AI/Dev, Cây thư mục, Gỡ app tận gốc, Khởi động, Sức khỏe máy) + Chổi Nổi trong suốt. Bộ cài **Inno Setup 6** sạch Defender (`33.51 MB`), ACL `icacls`/`0700`. | [Trang chủ](https://sweepneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/SweepNeo/releases/tag/v1.2.3) · [SECURITY](https://github.com/cuongneo/SweepNeo/blob/main/SECURITY.md) |
 | **✅ TickNeo** | **`v2.3.3`** | Windows 10/11 · macOS (M1–M4 / Intel) · iPhone PWA | Nhắc việc 2-trong-1: **TickAI** (quét file `.md` từ Antigravity, Claude, ChatGPT, Cursor) &amp; **TickDaily** đồng bộ Cloud 2 chiều mã hóa **E2E AES-256-GCM**. Bong bóng nổi (`--parent-pid` watchdog), `Ctrl+Alt+T`, `Ctrl+K`. Bộ cài **Inno Setup 6** sạch Defender (`33.30 MB`). | [Trang chủ](https://tickneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/TickNeo/releases/tag/v2.3.3) · [SECURITY](https://github.com/cuongneo/TickNeo/blob/main/SECURITY.md) |
 | **🖼️ FrameNeo** | **`v2.1.0`** | Android 5.0+ (APK `2.53 MB`) · iPhone/iPad PWA | Biến điện thoại cũ thành Khung ảnh số **Google Photos** bền bỉ 24/7: ghép 2–3 ảnh dọc, Lịch iCloud/Google `.ics`, Âm lịch VN offline, thời tiết, Quote &amp; Remote 4G PIN SHA-256. Vá 5 lỗi 24/7 (tự hồi phục Wi-Fi, chống OOM, bảo vệ nhiệt pin &amp; burn-in OLED, lịch ngủ `00:00`). | [Trang chủ](https://frameneo.cuongthethoi.com) · [Release](https://github.com/cuongneo/FrameNeo/releases/tag/v2.1.0) · [SECURITY](https://github.com/cuongneo/FrameNeo/blob/main/SECURITY.md) |
@@ -39,9 +39,9 @@
 
 <div align="center">
   <a href="https://keepdriveneo.cuongthethoi.com/">
-    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=12" alt="KeepDriveNeo v3.3.9 Dual-Pane Interface" width="90%" />
+    <img src="https://raw.githubusercontent.com/cuongneo/KeepDriveNeo/main/images/01_main_dual_pane.png?v=12" alt="KeepDriveNeo v3.3.10 Dual-Pane Interface" width="90%" />
   </a>
-  <p><sub><b>KeepDriveNeo v3.3.9</b> — Miễn phí 100% trọn đời cho cộng đồng • <em>100% free forever for the community</em></sub></p>
+  <p><sub><b>KeepDriveNeo v3.3.10</b> — Miễn phí 100% trọn đời cho cộng đồng • <em>100% free forever for the community</em></sub></p>
 </div>
 
 ---
